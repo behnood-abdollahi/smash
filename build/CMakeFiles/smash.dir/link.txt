@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/smash.dir/link.d CMakeFiles/smash.dir/src/main.c.o CMakeFiles/smash.dir/src/parser.c.o CMakeFiles/smash.dir/src/exec.c.o -o smash

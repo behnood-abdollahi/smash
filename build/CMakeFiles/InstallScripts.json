@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/behnood/Projects/smash/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

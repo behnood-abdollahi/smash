@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/behnood/Projects/smash/build",
+  "command": "/usr/bin/cc  -I/home/behnood/Projects/smash/include -Wall -Wextra -Werror -o CMakeFiles/smash.dir/src/main.c.o -c /home/behnood/Projects/smash/src/main.c",
+  "file": "/home/behnood/Projects/smash/src/main.c",
+  "output": "CMakeFiles/smash.dir/src/main.c.o"
+},
+{
+  "directory": "/home/behnood/Projects/smash/build",
+  "command": "/usr/bin/cc  -I/home/behnood/Projects/smash/include -Wall -Wextra -Werror -o CMakeFiles/smash.dir/src/parser.c.o -c /home/behnood/Projects/smash/src/parser.c",
+  "file": "/home/behnood/Projects/smash/src/parser.c",
+  "output": "CMakeFiles/smash.dir/src/parser.c.o"
+},
+{
+  "directory": "/home/behnood/Projects/smash/build",
+  "command": "/usr/bin/cc  -I/home/behnood/Projects/smash/include -Wall -Wextra -Werror -o CMakeFiles/smash.dir/src/exec.c.o -c /home/behnood/Projects/smash/src/exec.c",
+  "file": "/home/behnood/Projects/smash/src/exec.c",
+  "output": "CMakeFiles/smash.dir/src/exec.c.o"
+}
+]
